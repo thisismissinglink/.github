@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/mark.png" width="112" height="112" alt="Missing Link broken-chain logo">
+  <img src="./assets/mark-transparent.png" width="112" height="112" alt="Missing Link broken-chain logo">
   <h1>Missing Link</h1>
   <p>Open-source tools for LinkedIn sessions and HTTP integrations.</p>
   <p>
