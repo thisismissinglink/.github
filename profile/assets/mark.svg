@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Missing Link broken-chain mark</title>
+  <rect width="512" height="512" fill="#10151d"/>
+  <circle cx="256" cy="256" r="207" fill="none" stroke="#253241" stroke-width="3"/>
+  <g fill="none" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M263 180l42-42a49 49 0 0 1 69 69l-42 42a49 49 0 0 1-50 12" stroke="#8cf5d2"/>
+    <path d="M249 332l-42 42a49 49 0 0 1-69-69l42-42a49 49 0 0 1 50-12" stroke="#eff7f5"/>
+  </g>
+  <path d="M208 195l-18-27m6 52-32-7m140 104 18 27m-6-52 32 7" fill="none" stroke="#8cf5d2" stroke-width="11" stroke-linecap="round"/>
+</svg>
