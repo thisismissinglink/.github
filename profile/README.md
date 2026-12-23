@@ -14,3 +14,4 @@
 | Project | Description |
 | --- | --- |
 | [**link**](https://github.com/thisismissinglink/link) | Zero-browser, zero-dependency, deployment-agnostic TypeScript LinkedIn RESTful v1 API gateway and session pool. |
+| [**navi**](https://github.com/thisismissinglink/navi) | Browserless LinkedIn session refresher and versioned session store writer for link. |
